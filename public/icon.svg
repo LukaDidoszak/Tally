@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Tally">
-  <rect width="512" height="512" fill="#0d2a21"/>
-  <rect x="96" y="96" width="320" height="320" rx="72" fill="#e9efe1"/>
-  <path d="M176 160v192M256 160v192M336 160v192" stroke="#0e3b2b" stroke-width="34" stroke-linecap="round"/>
-  <path d="M136 252h240" stroke="#c2813f" stroke-width="34" stroke-linecap="round"/>
-</svg>
